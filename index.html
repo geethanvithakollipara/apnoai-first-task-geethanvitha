@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Geethanvitha Kollipara, Computer Science student building full-stack and AI applications.">
+  <title>Geethanvitha Kollipara | Full-Stack Developer Portfolio</title>
+  <meta property="og:title" content="Geethanvitha Kollipara | Full-Stack Developer Portfolio">
+  <meta property="og:description" content="Projects in full-stack web development and AI.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    // Apply the saved or system theme before the page paints
+    (function () {
+      var theme;
+      try { theme = localStorage.getItem("theme"); } catch (e) {}
+      if (!theme) theme = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.dataset.theme = theme;
+    })();
+  </script>
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="logo">Geethanvitha<span>.</span></a>
+      <nav aria-label="Main">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button id="theme-toggle" type="button">Dark mode</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Home -->
+    <section id="home" class="hero">
+      <div class="container">
+        <p class="eyebrow">Hello, I am</p>
+        <h1>Geethanvitha Kollipara</h1>
+        <p class="lead">Full-Stack Developer | AI Enthusiast | Building Practical Software Solutions.</p>
+        <div class="buttons">
+          <a class="btn primary" href="#projects">View projects</a>
+          <a class="btn" href="resume.pdf" download="Geethanvitha_Kollipara_Resume.pdf">Download resume</a>
+        </div>
+        <div class="icons">
+          <a href="https://github.com/geethanvithakollipara" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38v-1.34c-2.23.48-2.7-1.07-2.7-1.07-.36-.93-.89-1.18-.89-1.18-.73-.5.06-.49.06-.49.8.06 1.23.83 1.23.83.72 1.23 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg></a>
+          <a href="https://linkedin.com/in/geethanvitha-kollipara-b31635404" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1 0h14a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H1a1 1 0 0 1-1-1V1a1 1 0 0 1 1-1zm1.4 13.6h2.4V6H2.400v7.600zM3.600 5a1.400 1.400 0 1 0 0-2.800 1.400 1.400 0 0 0 0 2.800zm2.600 8.600h2.4V9.8c0-1 .2-2 1.4-2s1.2 1.1 1.2 2v3.8h2.4V9.4c0-2-.4-3.6-2.800-3.600-1.1 0-1.9.6-2.2 1.2V6H6.200v7.600z"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. About -->
+    <section id="about">
+      <div class="container">
+        <h2>About</h2>
+        <p>I'm a third-year B.Tech Computer Science student at Guru Nanak Institute of Technology, Hyderabad, graduating in 2028. I enjoy building full-stack web applications and AI-powered solutions, from responsive interfaces and REST APIs to data-driven apps. I'm passionate about software engineering, problem-solving and building practical products.</p>
+
+        <h3>Skills</h3>
+        <div class="grid">
+          <div class="card"><h4>Programming</h4><p>Java, Python, JavaScript</p></div>
+          <div class="card"><h4>Frontend</h4><p>HTML, CSS, React</p></div>
+          <div class="card"><h4>Backend</h4><p>Node.js, Express, FastAPI</p></div>
+          <div class="card"><h4>Database</h4><p>MongoDB, SQL</p></div>
+          <div class="card"><h4>Tools</h4><p>Git, GitHub, Postman, VS Code, IntelliJ IDEA, Vercel, Render</p></div>
+          <div class=" card"><h4> Core Concepts</h4><p>Object-Oriented Programming (OOP), Data Structures & Algorithms (DSA), Full-Stack Development, Authentication, API Integration</p></div>
+        </div>
+
+        <h3>Experience</h3>
+        <div class="card">
+          <h4>Data Analyst Intern, Bluestock Fintech</h4>
+          <p class="muted">September to October 2026 · Remote, part-time</p>
+          <ul class="list">
+            <li><strong>Mutual Fund Analytics:</strong> data cleaning and exploratory analysis with Python and Pandas.</li>
+            <li><strong>N100 Financial Intelligence:</strong> cleaned and analysed financial datasets to support decisions.</li>
+          </ul>
+        </div>
+
+        <h3>Achievements and certifications</h3>
+        <div class="grid">
+          <div class="card"><h4>TechHorizon - National Hackathon</h4><p>Team Lead and Finalist in the Generative AI domain</p></div>
+          <div class="card"><h4>Additional Hackathon Achievements</h4><p>Advanced to the second round in StartupX and Adobe Hackathons</p></div>
+          <div class="card"><h4>BrainOff 2026 - AI Quiz</h4><p>Secured Rank 142 among 5,079 participants.</p></div>
+          <div class="card"><h4>Deloitte - Forage</h4><p>Successfully completed the Technology Virtual Experience Program (2026).</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Services -->
+    <section id="projects" class="alt">
+      <div class="container">
+        <h2>Projects</h2>
+        <p>Things I have built and am building.</p>
+        <div class="cards">
+          <article class="card project">
+            <p class="kind">Full-stack development</p>
+            <h3>Showtime</h3>
+            <p>A movie booking platform.</p>
+            <ul class="list"><li>Seat booking with interactive seat maps</li><li>Gate QR validation</li><li>Admin controls and concessions</li></ul>
+            <p class="stack">React, TypeScript, Vite, Express, Tailwind CSS</p>
+            <div class="links" data-project="SHOWTIME"></div>
+          </article>
+          <article class="card project">
+            <p class="kind">AI-powered DevOps</p>
+            <h3>OpsMind</h3>
+            <p>An assistant for CI/CD failures.</p>
+            <ul class="list"><li>Incident analysis from build logs</li><li>CI/CD failure diagnosis with LLM APIs</li><li>Fixes approved by a person before use</li></ul>
+            <p class="stack">Python, FastAPI, PostgreSQL, Docker</p>
+            <div class="links" data-project="OPSMIND"></div>
+          </article>
+          <article class="card project">
+            <p class="kind">OCR and translation · In progress</p>
+            <h3>Otaku</h3>
+            <p>A manga translation prototype.</p>
+            <ul class="list"><li>Extracts text from manga pages</li><li>Translates Japanese and Korean to English</li><li>Separate frontend and backend services</li></ul>
+            <p class="stack">Node.js, Express, MongoDB, Vite, OCR</p>
+            <div class="links" data-project="OTAKU"></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Contact -->
+    <section id="contact">
+      <div class="container">
+        <h2>Contact</h2>
+        <p>I am open to internships, hackathons and collaborations.</p>
+        <div class="buttons">
+          <a class="btn primary" href="mailto:geethanvithakollipara@gmail.com">Email </a>
+          <a class="btn" href="https://github.com/geethanvithakollipara" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn" href="https://linkedin.com/in/geethanvitha-kollipara-b31635404" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn" href="resume.pdf" download="Geethanvitha_Kollipara_Resume.pdf">Download resume</a>
+        </div>
+        <p class="email">geethanvithakollipara@gmail.com</p>
+
+      </div>
+    </section>
+  </main>
+
+  <footer>&copy; 2026 Geethanvitha Kollipara</footer>
+
+  <script>
+    var button = document.getElementById("theme-toggle");
+    var root = document.documentElement;
+    function label() {
+      button.textContent = root.dataset.theme === "dark" ? "Light mode" : "Dark mode";
+    }
+    button.addEventListener("click", function () {
+      root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark";
+      try { localStorage.setItem("theme", root.dataset.theme); } catch (e) {}
+      label();
+    });
+    label();
+
+    // Paste your project URLs here. A button appears only when its URL is filled in.
+    var projectLinks = {
+      SHOWTIME: { code: "", demo: "" },
+      OPSMIND:  { code: "", demo: "" },
+      OTAKU:    { code: "", demo: "" }
+    };
+    document.querySelectorAll("[data-project]").forEach(function (box) {
+      var urls = projectLinks[box.dataset.project];
+      [["code", "GitHub"], ["demo", "Live demo"]].forEach(function (item) {
+        if (!urls[item[0]]) return;
+        var a = document.createElement("a");
+        a.href = urls[item[0]];
+        a.textContent = item[1];
+        a.className = "btn";
+        a.target = "_blank";
+        a.rel = "noopener";
+        box.appendChild(a);
+      });
+    });
+
+    document.getElementById("contact-form").addEventListener("submit", function (event) {
+      event.preventDefault();
+      var name = this.elements.namedItem("name").value;
+      var message = this.elements.namedItem("message").value;
+      location.href = "mailto:geethanvithakollipara@gmail.com?subject=" +
+        encodeURIComponent("Portfolio message from " + name) +
+        "&body=" + encodeURIComponent(message);
+    });
+  </script>
+</body>
+</html>
