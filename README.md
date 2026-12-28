@@ -25,8 +25,6 @@ It is designed to present my work and make it easier for recruiters, mentors, an
 - CSS3
 - JavaScript
 
-*Update this list to match the technologies actually used in the repository.*
-
 ## 🎯 Career Interests
 - Full Stack Web Development.
 - Artificial Intelligence.
